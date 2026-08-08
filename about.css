@@ -52,7 +52,7 @@ p{
     margin-left: 350px;
     margin-top: 150px;
 }
-button{
+#faaa{
     background-color:inherit ;
     color: white;
     margin-left: 600px;
@@ -60,4 +60,15 @@ button{
     /* border-radius: 50%; */
     border-color: black;
     border: 0px;
+}
+button{
+background-color: inherit;
+  color: white;
+  border:0px ;
+  margin-bottom: 120px;
+  /* margin-right: ; */
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  /* display: flex; */
+  /* justify-content: center; */
 }

@@ -151,9 +151,24 @@ span{
 
 }
 button{
-  background-color: inherit;
-  color: white;
+background-color: inherit;
+  color: rgb(243, 228, 228);
   border:0px ;
   margin-bottom: 120px;
   /* margin-right: ; */
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
 }
+.navigation{
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* a{
+  position: absolute;
+  margin-bottom: 120px;
+  margin-left: 300px;
+} */
+/* #Login{
+  position: absolute;
+  margin-bottom: 120px;
+  margin-left: 200px;
+} */
