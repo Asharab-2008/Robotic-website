@@ -126,6 +126,18 @@ button:hover {
   width: 100%;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
   position: relative;
+  transition: all 0.3s ease;
+}
+
+.about-content:hover,
+.problem:hover,
+.How:hover,
+.Products:hover,
+.continue:hover {
+  background: rgba(9, 97, 146, 0.55);
+  border-color: rgba(0, 242, 254, 0.6);
+  box-shadow: 0 15px 35px rgba(0, 242, 254, 0.3);
+  transform: translateY(-5px);
 }
 
 .about-container h1,
@@ -158,6 +170,15 @@ button:hover {
   gap: 12px;
   font-size: 18px;
   color: #cfd8dc;
+  transition: all 0.3s ease;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.Products li:hover {
+  color: #00f2fe;
+  transform: translateX(6px);
+  background: rgba(0, 242, 254, 0.08);
 }
 
 .Products li::before {

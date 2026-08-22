@@ -89,7 +89,6 @@ button:hover {
   transform: translateY(-2px);
 }
 
-/* Shop Outer Container */
 .shop-wrapper {
   width: 100%;
   max-width: 1100px;
@@ -119,7 +118,6 @@ button:hover {
   line-height: 1.6;
 }
 
-/* Product Grid */
 .product-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -127,7 +125,6 @@ button:hover {
   width: 100%;
 }
 
-/* Product Card */
 .product-card {
   background: rgba(9, 97, 146, 0.35);
   backdrop-filter: blur(12px);
@@ -138,17 +135,17 @@ button:hover {
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
   text-align: left;
 }
 
 .product-card:hover {
   transform: translateY(-6px);
+  background: rgba(9, 97, 146, 0.55);
   border-color: rgba(0, 242, 254, 0.6);
-  box-shadow: 0 15px 35px rgba(0, 242, 254, 0.25);
+  box-shadow: 0 15px 35px rgba(0, 242, 254, 0.3);
 }
 
-/* Product Image Box */
 .product-image-box {
   position: relative;
   width: 100%;
@@ -184,7 +181,6 @@ button:hover {
   box-shadow: 0 0 10px rgba(0, 242, 254, 0.4);
 }
 
-/* Product Details */
 .product-details {
   padding: 20px;
   display: flex;
@@ -206,7 +202,6 @@ button:hover {
   flex-grow: 1;
 }
 
-/* Technical Specifications */
 .specs-list {
   display: flex;
   flex-wrap: wrap;
@@ -224,9 +219,15 @@ button:hover {
   padding: 4px 8px;
   border-radius: 6px;
   text-shadow: none;
+  transition: all 0.3s ease;
 }
 
-/* Card Footer (Price & Button) */
+.specs-list span:hover {
+  background: rgba(0, 242, 254, 0.2);
+  border-color: #00f2fe;
+  color: #ffffff;
+}
+
 .product-footer {
   display: flex;
   justify-content: space-between;
@@ -261,7 +262,6 @@ button:hover {
   color: #000000;
 }
 
-/* Site Footer */
 .site-footer {
   z-index: 5;
   margin-top: 40px;
@@ -273,4 +273,10 @@ button:hover {
   font-size: 14px;
   color: #cfd8dc;
   text-align: center;
+  transition: all 0.3s ease;
+}
+
+.site-footer:hover {
+  background: rgba(9, 97, 146, 0.45);
+  border-color: rgba(0, 242, 254, 0.4);
 }

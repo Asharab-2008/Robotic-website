@@ -99,8 +99,17 @@ button:hover {
   border: 1px solid rgba(255, 255, 255, 0.2);
   width: 100%;
   max-width: 500px;
+  flex: 1 1 420px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
   text-align: left;
+  transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+  background: rgba(9, 97, 146, 0.55);
+  border-color: rgba(0, 242, 254, 0.6);
+  box-shadow: 0 15px 35px rgba(0, 242, 254, 0.3);
+  transform: translateY(-5px);
 }
 
 .contact-card h1 {
@@ -193,19 +202,19 @@ button:hover {
   color: #000000;
 }
 
-/* Wrapper Layout for Form & Info Card (Vertical Stack) */
 .contact-wrapper {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
   gap: 30px;
-  max-width: 500px;
+  max-width: 1050px;
   width: 100%;
-  align-items: center;
   z-index: 5;
   margin-top: 10px;
 }
 
-/* Company Address / Info Card */
 .info-card {
   z-index: 5;
   background: rgba(9, 97, 146, 0.35);
@@ -216,11 +225,20 @@ button:hover {
   border: 1px solid rgba(255, 255, 255, 0.2);
   width: 100%;
   max-width: 500px;
+  flex: 1 1 420px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
   text-align: left;
   display: flex;
   flex-direction: column;
   gap: 24px;
+  transition: all 0.3s ease;
+}
+
+.info-card:hover {
+  background: rgba(9, 97, 146, 0.55);
+  border-color: rgba(0, 242, 254, 0.6);
+  box-shadow: 0 15px 35px rgba(0, 242, 254, 0.3);
+  transform: translateY(-5px);
 }
 
 .info-card h2 {
@@ -228,13 +246,20 @@ button:hover {
   color: #ffffff;
   text-shadow: 0 0 15px rgba(0, 242, 254, 0.6);
   margin-bottom: 5px;
-  
 }
 
 .info-item {
   display: flex;
   align-items: flex-start;
   gap: 15px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.info-item:hover {
+  background: rgba(0, 242, 254, 0.1);
+  transform: translateX(5px);
 }
 
 .info-item .icon {
@@ -260,7 +285,6 @@ button:hover {
   line-height: 1.5;
 }
 
-/* Site Footer */
 .site-footer {
   z-index: 5;
   margin-top: 40px;
@@ -272,4 +296,10 @@ button:hover {
   font-size: 14px;
   color: #cfd8dc;
   text-align: center;
+  transition: all 0.3s ease;
+}
+
+.site-footer:hover {
+  background: rgba(9, 97, 146, 0.45);
+  border-color: rgba(0, 242, 254, 0.4);
 }

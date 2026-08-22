@@ -13,12 +13,10 @@ html, body {
   overflow-x: hidden;
 }
 
-/* Futuristic Hero Section */
 #box1 {
   position: relative;
   width: 100vw;
   height: 100vh;
-  /* Dark gradient overlay + hero image */
   background: linear-gradient(180deg, rgba(5, 10, 15, 0.6) 0%, rgba(5, 10, 15, 0.85) 100%),
               url("hero.png") no-repeat center center / cover;
   display: flex;
@@ -29,7 +27,6 @@ html, body {
   padding: 20px;
 }
 
-/* Hero Content Styling */
 #box1 h1 {
   font-size: 64px;
   font-weight: 800;
@@ -62,9 +59,10 @@ html, body {
   padding: 25px;
   text-align: center;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  cursor: pointer;
 }
 
-/* Glowing Action Button */
 .hero-btn {
   padding: 14px 32px;
   font-size: 18px;
@@ -85,20 +83,22 @@ html, body {
   box-shadow: 0 0 25px rgba(79, 172, 254, 0.8);
   transform: translateY(-3px);
 }
-#box2{
+
+#box2 {
   position: relative;
   width: 100vw;
   height: 100vh;
   background: linear-gradient(180deg, rgba(5, 10, 15, 0.6) 0%, rgba(5, 10, 15, 0.85) 100%),
               url("hero2.png") no-repeat center center / cover;
-display: flex;
-flex-direction: column;
-justify-content: center;
-align-items: center;
-text-align: center;
-padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
 }
-#box2 h1{
+
+#box2 h1 {
   font-size: 64px;
   font-weight: 800;
   letter-spacing: 3px;
@@ -110,7 +110,8 @@ padding: 20px;
   top: 5%;
   left: 2%;
 }
-#box2 p{
+
+#box2 p {
   font-size: 20px;
   max-width: 500px;
   color: #cfd8dc;
@@ -129,21 +130,25 @@ padding: 20px;
   padding: 25px;
   text-align: center;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  cursor: pointer;
 }
-#box3{
+
+#box3 {
   position: relative;
   width: 100vw;
   height: 100vh;
   background: linear-gradient(180deg, rgba(5, 10, 15, 0.6) 0%, rgba(5, 10, 15, 0.85) 100%),
               url("hero3.png") no-repeat center center / cover;
-display: flex;
-flex-direction: column;
-justify-content: center;
-align-items: center;
-text-align: center;
-padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
 }
-#box3 h1{
+
+#box3 h1 {
   font-size: 64px;
   font-weight: 800;
   letter-spacing: 3px;
@@ -155,7 +160,8 @@ padding: 20px;
   top: 5%;
   left: 2%;
 }
-#box3 p{
+
+#box3 p {
   font-size: 20px;
   max-width: 500px;
   color: #cfd8dc;
@@ -174,25 +180,30 @@ padding: 20px;
   padding: 25px;
   text-align: center;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  cursor: pointer;
 }
-.ne{
+
+.ne {
   width: 100vw;
   height: 20vh;
-  background-color: #096192 ;
+  background-color: #096192;
   padding-left: 3%;
+  transition: all 0.3s ease;
 }
-#box2 p:hover{
-  background: #096192;
-  box-shadow: 0 0 25px rgba(79, 172, 254, 0.8);
-  transform: translateY(-3px);
+
+.ne:hover {
+  background-color: rgba(9, 97, 146, 0.95);
+  box-shadow: 0 0 30px rgba(0, 242, 254, 0.6);
+  transform: translateY(-2px);
 }
-#box3 p:hover{
-  background: #096192;
-  box-shadow: 0 0 25px rgba(79, 172, 254, 0.8);
-  transform: translateY(-3px);
-}
-#box1 p:hover{
-  background: #096192;
-  box-shadow: 0 0 25px rgba(79, 172, 254, 0.8);
-  transform: translateY(-3px);
+
+#box1 p:hover,
+#box2 p:hover,
+#box3 p:hover {
+  background: rgba(9, 97, 146, 0.85);
+  border-color: #00f2fe;
+  box-shadow: 0 12px 35px rgba(0, 242, 254, 0.6);
+  transform: translateY(-5px) scale(1.02);
+  color: #ffffff;
 }
